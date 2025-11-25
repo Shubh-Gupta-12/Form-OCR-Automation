@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenv
+.venv/
+
+# Outputs & big files
+out/
+*.csv
+*.jpg
+*.png
+
+# Credentials / secrets
+credentials/
+*.json
+
+# Editors
+.vscode/
